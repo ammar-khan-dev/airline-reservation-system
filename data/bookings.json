@@ -1,0 +1,19 @@
+[
+  {
+    "booking_id": "BK1001",
+    "user_id": "U1002",
+    "flight_id": "SW209",
+    "passengers": [
+      {
+        "name": "Demo Passenger",
+        "age": 25,
+        "gender": "Male",
+        "seat": "7D"
+      }
+    ],
+    "total_price": 45000.0,
+    "status": "Confirmed",
+    "payment_id": "PAY1001",
+    "booked_at": "2026-12-01 12:09"
+  }
+]

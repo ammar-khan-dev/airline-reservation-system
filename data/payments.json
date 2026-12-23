@@ -1,0 +1,10 @@
+[
+  {
+    "payment_id": "PAY1001",
+    "booking_id": "BK1001",
+    "amount": 45000.0,
+    "method": "Card",
+    "status": "Paid",
+    "paid_at": "2026-12-01 12:09"
+  }
+]
