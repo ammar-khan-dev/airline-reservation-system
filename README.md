@@ -4,6 +4,10 @@ A full flight booking web app built with **Python, Streamlit and Object-Oriented
 
 > University OOP lab project by **Muhammad Ammar Khan** — [github.com/ammar-khan-dev](https://github.com/ammar-khan-dev)
 
+
+https://github.com/user-attachments/assets/ff8da8f0-a502-40fb-b38c-c46e6fb6888a
+
+
 ## Features
 
 - **Home page** with hero/travel videos, quick flight search, destinations, offers and FAQs
