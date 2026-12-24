@@ -60,3 +60,26 @@ All data in this repository is demo/sample data. Payments are simulated — no r
 ## Screenshots
 
 <!-- Add screenshots here: home, search, seat map, admin dashboard -->
+**Home**
+
+![Home](assets/screenshots/01-home.png)
+
+**Flight search**
+
+![Flight search](assets/screenshots/03-search.png)
+
+**Search results**
+
+![Search results](assets/screenshots/04-search-results.png)
+
+**Seat selection**
+
+![Seat selection](assets/screenshots/06-seat-map.png)
+
+**My bookings**
+
+![My bookings](assets/screenshots/08-my-bookings.png)
+
+**Admin dashboard**
+
+![Admin dashboard](assets/screenshots/09-admin-dashboard.png)
